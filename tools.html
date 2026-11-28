@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools — Nine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="avatar.webp" alt=""> Nine</a>
+    <div class="navlinks">
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a href="servers.html" data-i18n="nav.servers">Servers</a>
+      <a href="tools.html" aria-current="page" data-i18n="nav.tools">Tools</a>
+      <a href="specs.html" data-i18n="nav.specs">PC Specs</a>
+      <a href="translations.html" data-i18n="nav.translations">Translations</a>
+      <a href="socials.html" data-i18n="nav.socials">Socials</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en" class="active" aria-pressed="true"><span class="flag">🇬🇧</span>EN</button>
+        <button type="button" data-lang="hu" aria-pressed="false"><span class="flag">🇭🇺</span>HU</button>
+        <button type="button" data-lang="ru" aria-pressed="false"><span class="flag">🇷🇺</span>RU</button>
+        <button type="button" data-lang="ja" aria-pressed="false"><span class="flag">🇯🇵</span>JA</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="tools.eyebrow">My toolkit</div>
+      <h2 data-i18n="tools.title">What I use</h2>
+      <p data-i18n="tools.desc">Browsers, code editors, and languages I work with day to day.</p>
+    </div>
+    <div class="tools-grid">
+      <div>
+        <div class="ptag" style="margin-bottom:10px;" data-i18n="tools.browsers">Browsers</div>
+        <div class="tools-list">
+          <div class="tools-item"><h4>Brave</h4><span data-i18n="tools.browser1">Current main browser</span></div>
+          <div class="tools-item"><h4>Chrome</h4><span data-i18n="tools.browser2">Previously used</span></div>
+          <div class="tools-item"><h4>Arc</h4><span data-i18n="tools.browser2">Previously used</span></div>
+          <div class="tools-item"><h4>Firefox</h4><span data-i18n="tools.browser2">Previously used</span></div>
+          <div class="tools-item"><h4>Opera GX</h4><span data-i18n="tools.browser2">Previously used</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="ptag" style="margin-bottom:10px;" data-i18n="tools.editors">Code editors</div>
+        <div class="tools-list">
+          <div class="tools-item"><h4>VS Code</h4></div>
+          <div class="tools-item"><h4>PyCharm (Pro)</h4></div>
+          <div class="tools-item"><h4>IntelliJ IDEA (Pro)</h4></div>
+          <div class="tools-item"><h4>VSCodium</h4></div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:26px;">
+      <div class="ptag" style="margin-bottom:10px;" data-i18n="tools.learning">Languages I'm learning</div>
+      <div class="translations-row" style="grid-template-columns:repeat(6,1fr);">
+        <div class="tchip">Python</div>
+        <div class="tchip">Java</div>
+        <div class="tchip">TypeScript</div>
+        <div class="tchip">HTML/CSS</div>
+        <div class="tchip">C#</div>
+        <div class="tchip">JavaScript</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fname"><span class="flame">🦊</span>Nine</div>
+  <span class="ftag" data-i18n="footer.tag">Glitched together in the Shatterspace. © 2026</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

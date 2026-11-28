@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translations — Nine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="avatar.webp" alt=""> Nine</a>
+    <div class="navlinks">
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a href="servers.html" data-i18n="nav.servers">Servers</a>
+      <a href="tools.html" data-i18n="nav.tools">Tools</a>
+      <a href="specs.html" data-i18n="nav.specs">PC Specs</a>
+      <a href="translations.html" aria-current="page" data-i18n="nav.translations">Translations</a>
+      <a href="socials.html" data-i18n="nav.socials">Socials</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en" class="active" aria-pressed="true"><span class="flag">🇬🇧</span>EN</button>
+        <button type="button" data-lang="hu" aria-pressed="false"><span class="flag">🇭🇺</span>HU</button>
+        <button type="button" data-lang="ru" aria-pressed="false"><span class="flag">🇷🇺</span>RU</button>
+        <button type="button" data-lang="ja" aria-pressed="false"><span class="flag">🇯🇵</span>JA</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="translations">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="loc.eyebrow">Localization</div>
+      <h2 data-i18n="loc.title">Translation work</h2>
+      <p data-i18n="loc.desc">Plugins and Discord bots translated into Hungarian, plus ongoing translation projects.</p>
+    </div>
+    <div class="projects-grid" style="grid-template-columns:1fr 1fr;">
+      <div class="pcard status-secondary">
+        <div class="ptag" data-i18n="loc.tag1">◆ Plugin translations</div>
+        <h3>Plugin-Translations</h3>
+        <p data-i18n="loc.desc1">Unofficial plugin translations — covers both config files and source code.</p>
+      </div>
+      <div class="pcard status-main">
+        <div class="ptag" data-i18n="loc.tag2">✦ Bot translations</div>
+        <h3>Discord-Bot-Translations</h3>
+        <p data-i18n="loc.desc2">Translating Discord bots straight from their source code.</p>
+      </div>
+    </div>
+    <div class="translations-row">
+      <div class="tchip"><span class="icon">🪵</span>Quark Logger</div>
+      <div class="tchip"><span class="icon">🎬</span>PreMID</div>
+      <div class="tchip"><span class="icon">🎁</span>GiveawayBoat</div>
+      <div class="tchip"><span class="icon">🤖</span>ProBot</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fname"><span class="flame">🦊</span>Nine</div>
+  <span class="ftag" data-i18n="footer.tag">Glitched together in the Shatterspace. © 2026</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

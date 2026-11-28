@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PC Specs — Nine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="avatar.webp" alt=""> Nine</a>
+    <div class="navlinks">
+      <a href="projects.html" data-i18n="nav.projects">Projects</a>
+      <a href="servers.html" data-i18n="nav.servers">Servers</a>
+      <a href="tools.html" data-i18n="nav.tools">Tools</a>
+      <a href="specs.html" aria-current="page" data-i18n="nav.specs">PC Specs</a>
+      <a href="translations.html" data-i18n="nav.translations">Translations</a>
+      <a href="socials.html" data-i18n="nav.socials">Socials</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en" class="active" aria-pressed="true"><span class="flag">🇬🇧</span>EN</button>
+        <button type="button" data-lang="hu" aria-pressed="false"><span class="flag">🇭🇺</span>HU</button>
+        <button type="button" data-lang="ru" aria-pressed="false"><span class="flag">🇷🇺</span>RU</button>
+        <button type="button" data-lang="ja" aria-pressed="false"><span class="flag">🇯🇵</span>JA</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="specs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="specs.eyebrow">Nine's rig</div>
+      <h2 data-i18n="specs.title">PC Specs</h2>
+      <p data-i18n="specs.desc">What's inside the machine and what's plugged into it.</p>
+    </div>
+    <div class="specs-grid">
+      <div>
+        <div class="ptag" style="margin-bottom:10px;" data-i18n="specs.components">Components</div>
+        <div class="specs-list">
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.cpu">CPU</span><span class="sval">Intel Core i5-14600K</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.cooler">CPU Cooler</span><span class="sval">ID-COOLING SE 207-XT ADVANCED</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.mobo">Motherboard</span><span class="sval">Gigabyte B760M D3HP DDR4</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.ram">RAM</span><span class="sval">Kingston FURY Beast 16GB DDR4</span></div>
+          <div class="specs-item"><span class="slabel2">GPU 1</span><span class="sval">Gigabyte RX 9060 XT 8GB</span></div>
+          <div class="specs-item"><span class="slabel2">GPU 2</span><span class="sval">Intel UHD Graphics 770<span class="note" data-i18n="specs.notInstalled">Not installed</span></span></div>
+        </div>
+      </div>
+      <div>
+        <div class="ptag" style="margin-bottom:10px;" data-i18n="specs.peripherals">Peripherals</div>
+        <div class="specs-list">
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.keyboard">Keyboard 1</span><span class="sval">Hama WK-300</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.keyboard2">Keyboard 2</span><span class="sval">Trust AVONN GXT 830-RW</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.mouse">Mouse</span><span class="sval">Spirit Of Gamer PRO-M8 Light Edition<span class="note" data-i18n="specs.black">Color: Black</span></span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.mic">Mic + Stand</span><span class="sval">Yenkee YMC 1030</span></div>
+          <div class="specs-item"><span class="slabel2" data-i18n="specs.monitor">Monitor</span><span class="sval">MSI Pro MP251L E2</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fname"><span class="flame">🦊</span>Nine</div>
+  <span class="ftag" data-i18n="footer.tag">Glitched together in the Shatterspace. © 2026</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

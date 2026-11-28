@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Nine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="avatar.webp" alt=""> Nine</a>
+    <div class="navlinks">
+      <a href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a>
+      <a href="servers.html" data-i18n="nav.servers">Servers</a>
+      <a href="tools.html" data-i18n="nav.tools">Tools</a>
+      <a href="specs.html" data-i18n="nav.specs">PC Specs</a>
+      <a href="translations.html" data-i18n="nav.translations">Translations</a>
+      <a href="socials.html" data-i18n="nav.socials">Socials</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en" class="active" aria-pressed="true"><span class="flag">🇬🇧</span>EN</button>
+        <button type="button" data-lang="hu" aria-pressed="false"><span class="flag">🇭🇺</span>HU</button>
+        <button type="button" data-lang="ru" aria-pressed="false"><span class="flag">🇷🇺</span>RU</button>
+        <button type="button" data-lang="ja" aria-pressed="false"><span class="flag">🇯🇵</span>JA</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="projects.eyebrow">Currently building</div>
+      <h2 data-i18n="projects.title">Projects</h2>
+      <p data-i18n="projects.desc">Three active builds, ranked by how much of my time they eat.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="pcard status-main">
+        <div class="ptag" data-i18n="projects.tag1">✦ Main project</div>
+        <h3>Ghosty</h3>
+        <p data-i18n="projects.desc1">A bot with security features and a bunch of useful tools, built on discord.js.</p>
+      </div>
+      <div class="pcard status-secondary">
+        <div class="ptag" data-i18n="projects.tag2">◆ Secondary project</div>
+        <h3>Mr. Monkey</h3>
+        <p data-i18n="projects.desc2">Built by Digifan — I've been helping out with the Components v2 side of it.</p>
+      </div>
+      <div class="pcard status-third">
+        <div class="ptag" data-i18n="projects.tag3">▲ Third project</div>
+        <h3>Eclipse</h3>
+        <p data-i18n="projects.desc3">A bot Nine and I are building together, coming in English and Hungarian.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="fname"><span class="flame">🦊</span>Nine</div>
+  <span class="ftag" data-i18n="footer.tag">Glitched together in the Shatterspace. © 2026</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
